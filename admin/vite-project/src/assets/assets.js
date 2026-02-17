@@ -64,6 +64,9 @@ import profile_image from './profile_image.png'
 import add_icon from './add_icon.png'
 import upload_area from './upload_area.png'
 
+
+export const url = "https://food-delivery-yltt.onrender.com"
+
 export const assets = {
     logo,
     basket_icon,
