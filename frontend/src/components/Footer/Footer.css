@@ -1,0 +1,133 @@
+.footer {
+  background: #1e1e1e;
+  color: #d9d9d9;
+  padding: 70px 8vw 30px;
+  margin-top: 100px;
+}
+
+/* Main Grid Layout */
+.footer-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 60px;
+}
+
+/* Left Section */
+.footer-left {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.footer-logo {
+  width: 160px;
+  margin-bottom: 18px;
+}
+
+.footer-description {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #bfbfbf;
+  margin-bottom: 25px;
+  max-width: 420px;
+}
+
+/* Social Icons */
+.footer-social {
+  display: flex;
+  gap: 15px;
+}
+
+.footer-social a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  background-color: #2a2a2a;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.footer-social a:hover {
+  background-color: #ff4d4d;
+  transform: translateY(-4px);
+}
+
+.footer-social img {
+  width: 18px;
+}
+
+/* Links & Contact Sections */
+.footer-links,
+.footer-contact {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-links h3,
+.footer-contact h3 {
+  font-size: 18px;
+  margin-bottom: 18px;
+  color: #ffffff;
+}
+
+.footer-links ul,
+.footer-contact ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li,
+.footer-contact li {
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.footer-links a,
+.footer-contact a {
+  text-decoration: none;
+  color: #bfbfbf;
+  transition: 0.3s ease;
+}
+
+.footer-links a:hover,
+.footer-contact a:hover {
+  color: #ff4d4d;
+  padding-left: 4px;
+}
+
+/* Bottom Section */
+.footer-bottom {
+  border-top: 1px solid #333;
+  margin-top: 50px;
+  padding-top: 20px;
+  text-align: center;
+  font-size: 14px;
+  color: #888;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .footer {
+    text-align: center;
+  }
+
+  .footer-left {
+    align-items: center;
+  }
+
+  .footer-description {
+    max-width: 100%;
+  }
+
+  .footer-social {
+    justify-content: center;
+  }
+}
